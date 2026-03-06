@@ -1,0 +1,93 @@
+{
+  "name": "Phisher's Repo",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "MoviesDrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive streaming with multiple quality options and versions",
+      "version": "1.1.1",
+      "author": "Phisher",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "src/providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://i.imgur.com/9bGkGMi.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "HiAnime",
+      "name": "HiAnime",
+      "description": "HiAnime Anime Streaming",
+      "version": "1.5.0",
+      "author": "Phisher",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "src/providers/hianime.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/hianime.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "XDMovies",
+      "name": "XDMovies",
+      "description": "XDMovies Multi-Lang Movies/TVSeries Streaming",
+      "version": "1.1.2",
+      "author": "Phisher",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "src/providers/xdmovies.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://xdmovies.site/assets/logo1.png",
+      "contentLanguage": [
+        "hi"
+      ]
+    },
+    {
+      "id": "Pelisplushd",
+      "name": "Pelisplushd",
+      "description": "Pelisplushd (embed69) Movies & TV Series in Spanish/Latino and more",
+      "version": "1.0.0",
+      "author": "Phisher",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "src/providers/pelisplushd.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://pelisplushd.bz/images/logo.png",
+      "contentLanguage": [
+        "es",
+        "mx",
+        "en"
+      ]
+    }
+  ]
+}
